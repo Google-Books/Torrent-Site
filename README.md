@@ -21,7 +21,7 @@
       color: #333;
     }
 
-    /* Social bar at the very top */
+    /* Social bar (top) */
     .social {
       width: 100%;
       display: flex;
@@ -94,6 +94,14 @@
       flex-direction: column;
       align-items: center;
       min-height: 0;
+    }
+
+    /* Button group: Surprise sits directly above Torrent */
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 22px;
     }
 
     /* Torrent button: large 3D */
@@ -199,13 +207,15 @@
     </div>
 
     <div class="after">
-      <!-- Surprise button: near top -->
-      <a class="surprise-btn" href="https://araplhn.org/4/55dbef7d4d7e35ed4258c0a4f2fcb40c">Surprise 🎁</a>
-
       <div style="flex: 1;"></div>
 
-      <!-- Torrent button: slightly below the middle -->
-      <a class="torrent-btn" href="https://webtor.io">Torrent Website</a>
+      <div class="btn-group">
+        <!-- Surprise button: above Torrent -->
+        <a class="surprise-btn" href="https://araplhn.org/4/55dbef7d4d7e35ed4258c0a4f2fcb40c">Surprise 🎁</a>
+
+        <!-- Torrent button -->
+        <a class="torrent-btn" href="https://webtor.io">Torrent Website</a>
+      </div>
 
       <div style="flex: 1.2;"></div>
     </div>
